@@ -1,0 +1,343 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Crisis Intervention Test</title>
+
+<style>
+    body {
+        background-color: #0a0f1c;
+        color: #e6e6e6;
+        font-family: Arial, sans-serif;
+        padding: 20px;
+    }
+    h1 {
+        text-align: center;
+        color: #4da6ff;
+    }
+    .question {
+        background-color: #11182b;
+        padding: 15px;
+        border-radius: 10px;
+        margin-bottom: 20px;
+        border-left: 4px solid #4da6ff;
+    }
+    label {
+        display: block;
+        margin-left: 15px;
+        margin-top: 5px;
+        cursor: pointer;
+    }
+    button {
+        background-color: #4da6ff;
+        border: none;
+        padding: 12px 20px;
+        border-radius: 8px;
+        color: black;
+        cursor: pointer;
+        font-size: 16px;
+        font-weight: bold;
+        display: block;
+        margin: 25px auto;
+    }
+    #resultBox {
+        display: none;
+        margin-top: 30px;
+        padding: 20px;
+        background-color: #11182b;
+        border-radius: 10px;
+        border-left: 4px solid #4da6ff;
+    }
+    .correct { color: #4dff4d; font-weight: bold; }
+    .incorrect { color: #ff4d4d; font-weight: bold; }
+</style>
+
+</head>
+<body>
+
+<h1>Crisis Intervention Test</h1>
+
+<form id="testForm">
+
+<!-- ALL 30 QUESTIONS BELOW -->
+
+<div class="question">
+1. The primary goal when responding to a person with special needs is to:<br>
+<label><input type="radio" name="q1" value="a"> A. Establish physical control</label>
+<label><input type="radio" name="q1" value="b"> B. Ensure safety and de-escalate the situation</label>
+<label><input type="radio" name="q1" value="c"> C. Immediately call for backup</label>
+<label><input type="radio" name="q1" value="d"> D. Determine criminal intent</label>
+</div>
+
+<div class="question">
+2. Behavioral crises are best handled using:<br>
+<label><input type="radio" name="q2" value="a"> A. Aggressive commands</label>
+<label><input type="radio" name="q2" value="b"> B. Rapid physical intervention</label>
+<label><input type="radio" name="q2" value="c"> C. Patience, time, and distance</label>
+<label><input type="radio" name="q2" value="d"> D. Taking the subject to the ground</label>
+</div>
+
+<div class="question">
+3. “Baseline behavior” refers to:<br>
+<label><input type="radio" name="q3" value="a"> A. How a person acts during a crisis</label>
+<label><input type="radio" name="q3" value="b"> B. A person’s typical daily behavior</label>
+<label><input type="radio" name="q3" value="c"> C. Behavior after medication</label>
+<label><input type="radio" name="q3" value="d"> D. Behavior of individuals in custody</label>
+</div>
+
+<div class="question">
+4. A key sign of intellectual disability is:<br>
+<label><input type="radio" name="q4" value="a"> A. Sudden mood swings</label>
+<label><input type="radio" name="q4" value="b"> B. Difficulty understanding simple instructions</label>
+<label><input type="radio" name="q4" value="c"> C. Hallucinations</label>
+<label><input type="radio" name="q4" value="d"> D. Panic attacks</label>
+</div>
+
+<div class="question">
+5. Crisis Intervention Teams (CIT) primarily focus on:<br>
+<label><input type="radio" name="q5" value="a"> A. Use of force</label>
+<label><input type="radio" name="q5" value="b"> B. Arrest and transport</label>
+<label><input type="radio" name="q5" value="c"> C. De-escalation and connecting people to services</label>
+<label><input type="radio" name="q5" value="d"> D. Crowd control</label>
+</div>
+
+<div class="question">
+6. A person with autism may:<br>
+<label><input type="radio" name="q6" value="a"> A. Make strong eye contact</label>
+<label><input type="radio" name="q6" value="b"> B. Avoid touch or be sensitive to sensory input</label>
+<label><input type="radio" name="q6" value="c"> C. Easily follow complex commands</label>
+<label><input type="radio" name="q6" value="d"> D. Speak loudly and clearly under stress</label>
+</div>
+
+<div class="question">
+7. Signs of schizophrenia may include:<br>
+<label><input type="radio" name="q7" value="a"> A. High physical energy</label>
+<label><input type="radio" name="q7" value="b"> B. Hallucinations or delusional thinking</label>
+<label><input type="radio" name="q7" value="c"> C. Sudden weight loss</label>
+<label><input type="radio" name="q7" value="d"> D. Frequent headaches</label>
+</div>
+
+<div class="question">
+8. When encountering someone who is hallucinating, the officer should:<br>
+<label><input type="radio" name="q8" value="a"> A. Argue with the hallucinations</label>
+<label><input type="radio" name="q8" value="b"> B. Validate that the officer sees the same thing</label>
+<label><input type="radio" name="q8" value="c"> C. Acknowledge their feelings but not agree</label>
+<label><input type="radio" name="q8" value="d"> D. Order the person to stop</label>
+</div>
+
+<div class="question">
+9. “Time, distance, and cover” during crisis intervention are used to:<br>
+<label><input type="radio" name="q9" value="a"> A. Slow the situation and reduce the need for force</label>
+<label><input type="radio" name="q9" value="b"> B. Make room for backup units</label>
+<label><input type="radio" name="q9" value="c"> C. Force compliance</label>
+<label><input type="radio" name="q9" value="d"> D. Increase officer dominance</label>
+</div>
+
+<div class="question">
+10. A person with Down syndrome typically presents with:<br>
+<label><input type="radio" name="q10" value="a"> A. High aggression</label>
+<label><input type="radio" name="q10" value="b"> B. Distinct physical features and mild-to-moderate intellectual disability</label>
+<label><input type="radio" name="q10" value="c"> C. Violent behavior</label>
+<label><input type="radio" name="q10" value="d"> D. Memory loss similar to dementia</label>
+</div>
+
+<div class="question">
+11. When talking to an emotionally disturbed person (EDP), officers should:<br>
+<label><input type="radio" name="q11" value="a"> A. Use simple, clear commands</label>
+<label><input type="radio" name="q11" value="b"> B. Use multiple officers talking at once</label>
+<label><input type="radio" name="q11" value="c"> C. Shout to get attention</label>
+<label><input type="radio" name="q11" value="d"> D. Use complex explanations</label>
+</div>
+
+<div class="question">
+12. “Suicidal ideation” means:<br>
+<label><input type="radio" name="q12" value="a"> A. The person is angry at others</label>
+<label><input type="radio" name="q12" value="b"> B. Thoughts about self-harm or suicide</label>
+<label><input type="radio" name="q12" value="c"> C. Panic attacks</label>
+<label><input type="radio" name="q12" value="d"> D. Confusion during crisis</label>
+</div>
+
+<div class="question">
+13. The best way to approach someone in a sensory overload situation is to:<br>
+<label><input type="radio" name="q13" value="a"> A. Turn on lights and sirens</label>
+<label><input type="radio" name="q13" value="b"> B. Reduce noise and stimulation</label>
+<label><input type="radio" name="q13" value="c"> C. Move quickly toward them</label>
+<label><input type="radio" name="q13" value="d"> D. Give rapid commands</label>
+</div>
+
+<div class="question">
+14. The Americans with Disabilities Act (ADA) requires police to:<br>
+<label><input type="radio" name="q14" value="a"> A. Provide reasonable accommodations when safe to do so</label>
+<label><input type="radio" name="q14" value="b"> B. Never arrest individuals with disabilities</label>
+<label><input type="radio" name="q14" value="c"> C. Ignore disability-based behavior</label>
+<label><input type="radio" name="q14" value="d"> D. Automatically call EMS</label>
+</div>
+
+<div class="question">
+15. “Least intrusive response” means:<br>
+<label><input type="radio" name="q15" value="a"> A. Hands-on control immediately</label>
+<label><input type="radio" name="q15" value="b"> B. Using the lowest level of force necessary</label>
+<label><input type="radio" name="q15" value="c"> C. Yelling first, then acting</label>
+<label><input type="radio" name="q15" value="d"> D. Talking only after detaining</label>
+</div>
+
+<div class="question">
+16. A sign of bipolar manic episode is:<br>
+<label><input type="radio" name="q16" value="a"> A. Slow speech</label>
+<label><input type="radio" name="q16" value="b"> B. Extreme energy, impulsive actions</label>
+<label><input type="radio" name="q16" value="c"> C. Social withdrawal</label>
+<label><input type="radio" name="q16" value="d"> D. Confusion and memory loss</label>
+</div>
+
+<div class="question">
+17. Individuals with PTSD may:<br>
+<label><input type="radio" name="q17" value="a"> A. React normally to loud noise</label>
+<label><input type="radio" name="q17" value="b"> B. Have flashbacks triggered by sensory cues</label>
+<label><input type="radio" name="q17" value="c"> C. Show no emotional reactions</label>
+<label><input type="radio" name="q17" value="d"> D. Always act aggressively</label>
+</div>
+
+<div class="question">
+18. When a person repeats your words back to you (echolalia), they may have:<br>
+<label><input type="radio" name="q18" value="a"> A. Autism spectrum disorder</label>
+<label><input type="radio" name="q18" value="b"> B. PTSD</label>
+<label><input type="radio" name="q18" value="c"> C. Bipolar disorder</label>
+<label><input type="radio" name="q18" value="d"> D. Schizophrenia</label>
+</div>
+
+<div class="question">
+19. Officers should switch to crisis-intervention mode when:<br>
+<label><input type="radio" name="q19" value="a"> A. The subject is committing a violent felony</label>
+<label><input type="radio" name="q19" value="b"> B. There’s a threat but no immediate danger</label>
+<label><input type="radio" name="q19" value="c"> C. Backup is far away</label>
+<label><input type="radio" name="q19" value="d"> D. The subject refuses to show ID</label>
+</div>
+
+<div class="question">
+20. “Active listening” involves:<br>
+<label><input type="radio" name="q20" value="a"> A. Interrupting to stay in control</label>
+<label><input type="radio" name="q20" value="b"> B. Repeating everything exactly</label>
+<label><input type="radio" name="q20" value="c"> C. Listening and responding with empathy</label>
+<label><input type="radio" name="q20" value="d"> D. Writing everything down silently</label>
+</div>
+
+<div class="question">
+21. When encountering someone with Alzheimer’s or dementia, you may notice:<br>
+<label><input type="radio" name="q21" value="a"> A. Clear memory and orientation</label>
+<label><input type="radio" name="q21" value="b"> B. Anger toward officers</label>
+<label><input type="radio" name="q21" value="c"> C. Disorientation and confusion</label>
+<label><input type="radio" name="q21" value="d"> D. Hallucinations 100% of the time</label>
+</div>
+
+<div class="question">
+22. The first priority in a mental health crisis is:<br>
+<label><input type="radio" name="q22" value="a"> A. Criminal investigation</label>
+<label><input type="radio" name="q22" value="b"> B. Officer and public safety</label>
+<label><input type="radio" name="q22" value="c"> C. Transport to hospital</label>
+<label><input type="radio" name="q22" value="d"> D. Arrest for disorderly conduct</label>
+</div>
+
+<div class="question">
+23. A good de-escalation tactic is:<br>
+<label><input type="radio" name="q23" value="a"> A. Use calm communication and slow movements</label>
+<label><input type="radio" name="q23" value="b"> B. Move rapidly toward the subject</label>
+<label><input type="radio" name="q23" value="c"> C. Call out the subject’s behavior loudly</label>
+<label><input type="radio" name="q23" value="d"> D. Stand very close to them</label>
+</div>
+
+<div class="question">
+24. Officers may use voluntary compliance when:<br>
+<label><input type="radio" name="q24" value="a"> A. The subject appears confused or overwhelmed</label>
+<label><input type="radio" name="q24" value="b"> B. The subject is threatening deadly force</label>
+<label><input type="radio" name="q24" value="c"> C. The subject is fleeing</label>
+<label><input type="radio" name="q24" value="d"> D. The subject is combative and striking</label>
+</div>
+
+<div class="question">
+25. A person with an intellectual disability may:<br>
+<label><input type="radio" name="q25" value="a"> A. Confess to things they did not do to please authority</label>
+<label><input type="radio" name="q25" value="b"> B. Always resist arrest</label>
+<label><input type="radio" name="q25" value="c"> C. Understand all legal rights clearly</label>
+<label><input type="radio" name="q25" value="d"> D. Speak using advanced vocabulary</label>
+</div>
+
+<div class="question">
+26. A common early warning sign of a behavioral crisis is:<br>
+<label><input type="radio" name="q26" value="a"> A. Calm and relaxed posture</label>
+<label><input type="radio" name="q26" value="b"> B. Rapid breathing, pacing, clenched fists</label>
+<label><input type="radio" name="q26" value="c"> C. Asking for help politely</label>
+<label><input type="radio" name="q26" value="d"> D. Sitting quietly</label>
+</div>
+
+<div class="question">
+27. “Crisis” is defined as:<br>
+<label><input type="radio" name="q27" value="a"> A. Any emotional reaction</label>
+<label><input type="radio" name="q27" value="b"> B. A temporary inability to cope using normal methods</label>
+<label><input type="radio" name="q27" value="c"> C. Long-term mental illness</label>
+<label><input type="radio" name="q27" value="d"> D. Criminal behavior</label>
+</div>
+
+<div class="question">
+28. A person with anxiety disorder may:<br>
+<label><input type="radio" name="q28" value="a"> A. Engage in logical, calm decision-making</label>
+<label><input type="radio" name="q28" value="b"> B. Experience chest tightness, shaking, or difficulty breathing</label>
+<label><input type="radio" name="q28" value="c"> C. Have hallucinations</label>
+<label><input type="radio" name="q28" value="d"> D. Show no physical symptoms</label>
+</div>
+
+<div class="question">
+29. If a person says they plan to hurt themselves, officers should:<br>
+<label><input type="radio" name="q29" value="a"> A. Ignore it unless they act</label>
+<label><input type="radio" name="q29" value="b"> B. Treat it as a legitimate threat</label>
+<label><input type="radio" name="q29" value="c"> C. Argue with them</label>
+<label><input type="radio" name="q29" value="d"> D. Tell them it’s illegal to say that</label>
+</div>
+
+<div class="question">
+30. The best way to end a crisis encounter is:<br>
+<label><input type="radio" name="q30" value="a"> A. Immediate arrest</label>
+<label><input type="radio" name="q30" value="b"> B. A safe resolution with minimal force</label>
+<label><input type="radio" name="q30" value="c"> C. Physical restraint</label>
+<label><input type="radio" name="q30" value="d"> D. Forcing the person to comply</label>
+</div>
+
+</form>
+
+<button onclick="gradeTest()">Submit Test</button>
+
+<div id="resultBox"></div>
+
+<script>
+// Correct answers EXACTLY as you gave them
+const correctAnswers = [
+"b","c","b","b","c","b","b","c","a","b",
+"a","b","b","a","b","b","b","a","b","c",
+"c","b","a","b","a","b","b","b","b","b"
+];
+
+function gradeTest() {
+    let score = 0;
+    let feedback = "";
+
+    for (let i = 1; i <= 30; i++) {
+        let selected = document.querySelector(`input[name="q${i}"]:checked`);
+        let answer = selected ? selected.value : "";
+        let correct = correctAnswers[i - 1];
+
+        if (answer === correct) {
+            score++;
+            feedback += `<p><strong>Question ${i}:</strong> <span class='correct'>Correct</span></p>`;
+        } else {
+            feedback += `<p><strong>Question ${i}:</strong> <span class='incorrect'>Incorrect</span> (Correct answer: ${correct.toUpperCase()})</p>`;
+        }
+    }
+
+    document.getElementById("resultBox").style.display = "block";
+    document.getElementById("resultBox").innerHTML =
+        `<h2>Your Score: ${score} / 30</h2>` + feedback;
+}
+</script>
+
+</body>
+</html>
